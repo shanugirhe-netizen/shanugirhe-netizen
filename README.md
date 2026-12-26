@@ -12,9 +12,7 @@ Welcome to my GitHub profile! I am currently participating in the **15 Days Dev 
 - Python (Basics)
 - Git & GitHub
 - 
-### Connect With Me
-- GitHub: [My GitHub Profile](https://github.com/shanugirhe-netizen)
-- LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/
-dimpal-girhe-703a8b403)
-
+### 🤝 Connect With Me
+- GitHub: [Dimpal Girhe](https://github.com/shanugirhe-netizen)
+- LinkedIn: [Dimpal Girhe](https://www.linkedin.com/in/dimpal-girhe-703a8b403)
 
